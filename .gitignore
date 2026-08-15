@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 音频/字幕测试产物（勿入库）
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.ogg
+# SRT 留给用户各自生成，不随库分发
+*.srt
+
+# 日志/临时
+*.log
+_tmp/
+.venv/
+venv/
