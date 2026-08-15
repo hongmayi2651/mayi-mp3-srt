@@ -81,6 +81,7 @@ MP3
 | `--language` | 自动检测 | 转写语言代码（zh/en/ja…），仅兜底生效 |
 | `--interlude` | `8` | 间奏判定阈值（秒），超过插空 cue |
 | `--no-fallback` | 关 | 禁用 faster-whisper 转写兜底 |
+| `--no-vad` | 关 | 转写时只跑 VAD-off 单遍（默认 VAD-on+VAD-off 双跑取段数多者；单跑省时但间奏处更易幻听） |
 | `--dry-run` | 关 | 仅识别 + 报告分支，不写文件 |
 | `-q/--quiet` | 关 | 仅输出 SRT 路径 |
 
